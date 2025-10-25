@@ -15,7 +15,7 @@ I'm a Junior Software Test Engineer passionate about software quality and automa
 - ✅ **ISTQB Certified Tester – Foundation Level**
 
 ## 💼 About Me
-- I'm a Software Tester at [Classera](https://www.linkedin.com/company/classera-inc-/)
+- I'm a Software Quality Control Engineer at [Classera](https://www.linkedin.com/company/classera-inc-/)
 - I have [2] years of experience in software quality
 
 📫 **Reach me on:** [LinkedIn](https://www.linkedin.com/in/rahma-shahba-a298a5189/)
